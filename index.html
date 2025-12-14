@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age Calculator</title>
+  <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="container d-flex justify-content-center align-items-center  vh-100">
+
+
+    <div class="content text-capitalize shadow-lg rounded">
+
+      <div class="content-text w-50">
+
+        <h1>Age Calculator</h1>
+        <h3>enter your date of brith :</h3>
+
+        <form method="get">
+          <input type="date" id="Date" name="date" class="form-control">
+        </form>
+
+        <button id="calc" class="btn btn-primary">Calculate Age</button>
+
+        <div class="result m-3">
+          <p class="p-2">your age is <span class="traget">... </span> years old</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
